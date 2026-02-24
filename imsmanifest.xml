@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_5jJfpYVVzHK" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">PhishShield</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="PhishShield_ORG">
+    <organization identifier="PhishShield_ORG">
+      <title>PhishShield</title>
+      <item identifier="PhishShield_SCO" isvisible="true" identifierref="__5jJfpYVVzHK_RES">
+        <title>PhishShield</title>
+        <adlcp:masteryscore>80</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__5jJfpYVVzHK_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5ptlAbqi7wu_P_0_44_1536_859.png" />
+      <file href="mobile/5q6nzjsdy9f_P_501_136_562_550.png" />
+      <file href="story_content/6QSkZVhzac1_44100_48_0.mp3" />
+      <file href="mobile/6HFftRuXxgP_P_0_80_1536_864.png" />
+      <file href="mobile/5fNdBb19Z3N.gif" />
+      <file href="mobile/68a8beHd5dw.png" />
+      <file href="mobile/5u70fTXQ6E5.png" />
+      <file href="story_content/5rR3Tfq7xUe_44100_48_0.mp3" />
+      <file href="mobile/5mdNvZlsGaJ.png" />
+      <file href="mobile/5dx7qpfIQQf.png" />
+      <file href="mobile/5udQNT43eoC.png" />
+      <file href="story_content/5fNxcDra4y9_44100_48_0.mp3" />
+      <file href="mobile/6Y2iiESPuZR.png" />
+      <file href="mobile/65vNUeLTkQg.png" />
+      <file href="mobile/68sVgwKf4EG.png" />
+      <file href="mobile/6RuoAjzIAFj.png" />
+      <file href="mobile/5lDljsW2gPO.png" />
+      <file href="mobile/6lJXml2eTIA.png" />
+      <file href="story_content/5pkVaunfUMH_44100_48_0.mp3" />
+      <file href="story_content/64qd4wjDkdl_44100_48_0.mp3" />
+      <file href="mobile/5qsJ2GRmWng.png" />
+      <file href="mobile/6CyOYLJIEW0.png" />
+      <file href="mobile/6KzYKKB9gkI.png" />
+      <file href="mobile/6RoXvHTMsEz.png" />
+      <file href="story_content/6cmibAamGje_44100_48_0.mp3" />
+      <file href="story_content/5fAj6n3Z8e1_44100_48_0.mp3" />
+      <file href="mobile/64wAMao78xZ.png" />
+      <file href="mobile/6P5g8Rs9WyX.png" />
+      <file href="mobile/62DFJlG15ui.png" />
+      <file href="mobile/6NkqAnfjXkH.png" />
+      <file href="story_content/6czr1QKdPIl_44100_48_0.mp3" />
+      <file href="story_content/6Ju3lEzkyZP_44100_48_0.mp3" />
+      <file href="mobile/5uyp6ALReLJ.png" />
+      <file href="story_content/5txaageQ2CA_44100_48_0.mp3" />
+      <file href="story_content/5mTmhdbZjO1_44100_48_0.mp3" />
+      <file href="mobile/6m8TnU1ptLd.png" />
+      <file href="mobile/5fehPc8b0rW.png" />
+      <file href="story_content/6BDPVZOqHxF_44100_48_0.mp3" />
+      <file href="mobile/6RiblG1MUth.png" />
+      <file href="story_content/6e13HQK7TD4_44100_48_0.mp3" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="mobile/txt__default_5WZaIn5NLB9.png" />
+      <file href="mobile/txt__default_6p4AvY0aXXj.png" />
+      <file href="mobile/txt__default_6fAOjaII5K5.png" />
+      <file href="mobile/txt__default_6H9xHnPgyDE.png" />
+      <file href="mobile/txt__default_5dXtVzRsEeV.png" />
+      <file href="mobile/txt__default_6lzBqs1eTP5.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5bbAEy0nFn8.js" />
+      <file href="html5/data/js/5fA356f6zAK.js" />
+      <file href="html5/data/js/5g6bbkIoiXu.js" />
+      <file href="html5/data/js/5nsKPAMqUvj.js" />
+      <file href="html5/data/js/5nUtUO5j6MY.js" />
+      <file href="html5/data/js/5VNTd5TRL05.js" />
+      <file href="html5/data/js/5XPiqK8G3rR.js" />
+      <file href="html5/data/js/65IwYqziFSd.js" />
+      <file href="html5/data/js/65KCI3Ay0my.js" />
+      <file href="html5/data/js/6eUVY3LMqLs.js" />
+      <file href="html5/data/js/6i8sutkGne7.js" />
+      <file href="html5/data/js/6jEPsGKk7am.js" />
+      <file href="html5/data/js/6jI1qgJ15m4.js" />
+      <file href="html5/data/js/6NbzrSWfhCj.js" />
+      <file href="html5/data/js/6nYhK6o0FDq.js" />
+      <file href="html5/data/js/6XbJf2CRCoi.js" />
+      <file href="html5/data/js/6ZvTHoRFta1.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
